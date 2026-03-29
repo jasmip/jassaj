@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my page</title>
+</head>
+<body>
+    <div class="blob"></div>
+<header>
+    <div class="logo">
+        <h1>my page</h1>
+        <section class="logo-section">
+            <nav>
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Contact">Contact</a>
+           </nav>
+
+    </div>
+        </section>
+
+    <div class="header-content">
+        <h2>Welcome to my page</h2>
+        <section class="header-section" id="about">
+            <img src="https://avatars.mds.yandex.net/i?id=f89eae15351b3bd0945fda6a04f2a8199ff3f41b-5878684-images-thumbs&n=13"
+             alt="Profile Picture">
+             <ul>
+                <li>My name is Jasmine</li>
+                <li>I am a web developer</li>
+                <li>I love coding and design</li>
+                </ul>
+        </div>
+        </section>
+
+
+    <script>
+        const blob = document.querySelector('.blob');
+
+        document.addEventListener('mousemove', e => {
+            blob.style.left = (e.clientX - 25) + 'px';
+            blob.style.top = (e.clientY - 25) + 'px';   
+
+            blob.style.transform = 'scale(1.2)';
+        });
+
+        document.addEventListener('mouseleave', (e) => {
+            blob.style.transform = 'scale(1)';
+        });
+
+
+    </script>
+
+
+</header>
+    
+</body>
+</html>
+            
+            
